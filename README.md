@@ -17,3 +17,13 @@ Includes Learning, Certifications and projects
    [Use AI for everyday tasks - Microsoft Certification.pdf](https://github.com/user-attachments/files/31262234/Use.AI.for.everyday.tasks.-.Microsoft.Certification.pdf)
 
 
+ 4. Foundations of Agentic AI in GitHub
+    https://learn.microsoft.com/api/achievements/share/en-us/TejashwiniVadeghar-1507/E6SXYNNP?sharingId=816309F74288AE3F
+
+    
+
+
+ 5.Introduction to natural language processing concepts
+   https://learn.microsoft.com/api/achievements/share/en-us/TejashwiniVadeghar-1507/FPVGBPRX?sharingId=816309F74288AE3F
+
+
